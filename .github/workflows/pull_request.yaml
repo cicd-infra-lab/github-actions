@@ -1,7 +1,7 @@
 name: pull-request-workflow
 on:
   pull_request:
-    tpyes: [opened]
+    types: [opened]
 
 jobs:
   pull-reqeust-job:
