@@ -23,4 +23,4 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.PERSONAL_ACCESS_TOKEN }}
         run: |
-          gh repo create "test-repo/${{ inputs.prefix }}-${{ inputs.name }}" --public --add-readme
+          gh repo create "cicd-infra-lab/${{ inputs.prefix }}-${{ inputs.name }}" --public --add-readme
